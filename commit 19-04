@@ -1,0 +1,70 @@
+Banco de Dados – Profa. Silvia Garcia
+
+Atividade Avaliativa
+Nome completo:
+Turma:
+
+Exercício 1:
+Faça um DER para cada Entidade solicitada informando pelo menos 4 atributos para cada um.
+Carro / Animal / Livro / Casa
+
+Exercício 2:
+Determine os tipos de atributos: Simples, Composto, Monovalorado, Multivalorado, pode ser nulo, Derivado
+
+A)
+345.567.234-78
+João da Silva
+Rua: Almenara Junqueira, 22 – Sorocaba – SP
+3243-1212 / 99874-5322
+
+B) 
+Loja Saraiva
+Rua das Andradas, 37
+Itu – SP – Cep: 15.000-000
+www.lojasaraiva.com.br
+contato@saraiva.com.br
+
+C)
+Nome: Lucas Pontes
+Salário: R$ 3.200,00
+Dependentes: Luana Pontes, Maria Pontes e Diego Pontes
+Profissão: Engenheiro
+Cidade: São Roque
+
+D)
+Lanchonete Dogão
+Rua da Majestada, 65 – Centro – Tatuí – SP
+dogao@hotmail.com
+3112-3443 / 9777-5454
+
+Exercício 3:
+Faça um DER para cada Entidade solicitada informando pelo menos 4 atributos para cada um.
+Computador / Aluno / Veículo / Televisão / Professor
+
+Exercício 4:
+Faça um DER para uma Secretaria escolar considerando as Entidades, adicionar pelo menos 4 atributos para cada Entidade:
+ Alunos
+ Professores
+ Turmas
+ Matrículas
+ Disciplinas
+ Boletins
+ Funcionários
+
+Relacionamento
+Entidades
+Realiza
+Aluno — Matrícula
+Pertence
+Turma — Matrícula
+Possui
+Aluno — Boletim
+Refere-se
+Disciplina — Boletim
+Leciona
+Professor — Disciplina
+Trabalha
+Funcionário — Secretaria
+Oferece
+Turma — Disciplina
+
